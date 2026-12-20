@@ -45,4 +45,4 @@ for i in range(n):
 <img width="401" height="183" alt="image" src="https://github.com/user-attachments/assets/146c9e94-b87d-4d47-88e7-a3631949a6af" />
 
 ## Result
-The program was executed successfully and the output was verified.
+The program was executed successfully and Pascal's Triangle was displayed.
