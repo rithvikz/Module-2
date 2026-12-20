@@ -24,4 +24,4 @@ result(a, b)
 <img width="396" height="97" alt="image" src="https://github.com/user-attachments/assets/fdf8366f-5f6b-4a24-bd1d-d535d800b42e" />
 
 ## Result
-The program was executed successfully and the output was verified
+The program was executed successfully and the modulo of the two entered numbers was displayed.
