@@ -35,4 +35,4 @@ else:
 <img width="243" height="68" alt="image" src="https://github.com/user-attachments/assets/5caf20c3-05d0-489e-a842-b539de6859bf" />
 
 ## Result
-Result: The program was executed successfully and the given number was checked for palindrome.
+The program was executed successfully and the given number was checked for palindrome.
