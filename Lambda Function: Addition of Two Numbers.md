@@ -21,4 +21,4 @@ print(f(a, b))
 <img width="406" height="91" alt="image" src="https://github.com/user-attachments/assets/15146702-8069-4f48-bdb2-0c3a509b9739" />
 
 ## Result
-The program was executed successfully and the output was verified.
+The program was executed successfully and the sum of the two entered numbers was displayed.
